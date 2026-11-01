@@ -1,0 +1,105 @@
+ID,Type,SKU,Name,Published,Is featured?,Visibility in catalog,Short description,Description,Tax status,In stock?,Regular price,Categories,Parent,Attribute 1 name,Attribute 1 value(s),Attribute 1 visible,Attribute 1 global
+,variable,polo-negro,Polo negro,1,0,visible,"Producto oficial del club, temporada 2026/27 «Nunca rendirse».","Ropa oficial del Club Balonmano Pozuelo de Calatrava, temporada 2026/27. Consulta la guía de tallas antes de comprar.",taxable,1,,Ropa oficial,,Talla,"XS, S, M, L, XL, 2XL, 3XL",1,0
+,variation,polo-negro-xs,Polo negro - XS,1,0,visible,,,taxable,1,30,,polo-negro,Talla,XS,1,0
+,variation,polo-negro-s,Polo negro - S,1,0,visible,,,taxable,1,30,,polo-negro,Talla,S,1,0
+,variation,polo-negro-m,Polo negro - M,1,0,visible,,,taxable,1,30,,polo-negro,Talla,M,1,0
+,variation,polo-negro-l,Polo negro - L,1,0,visible,,,taxable,1,30,,polo-negro,Talla,L,1,0
+,variation,polo-negro-xl,Polo negro - XL,1,0,visible,,,taxable,1,30,,polo-negro,Talla,XL,1,0
+,variation,polo-negro-2xl,Polo negro - 2XL,1,0,visible,,,taxable,1,30,,polo-negro,Talla,2XL,1,0
+,variation,polo-negro-3xl,Polo negro - 3XL,1,0,visible,,,taxable,1,30,,polo-negro,Talla,3XL,1,0
+,variable,polo-rojo,Polo rojo,1,0,visible,"Producto oficial del club, temporada 2026/27 «Nunca rendirse».","Ropa oficial del Club Balonmano Pozuelo de Calatrava, temporada 2026/27. Consulta la guía de tallas antes de comprar.",taxable,1,,Ropa oficial,,Talla,"XS, S, M, L, XL, 2XL, 3XL",1,0
+,variation,polo-rojo-xs,Polo rojo - XS,1,0,visible,,,taxable,1,30,,polo-rojo,Talla,XS,1,0
+,variation,polo-rojo-s,Polo rojo - S,1,0,visible,,,taxable,1,30,,polo-rojo,Talla,S,1,0
+,variation,polo-rojo-m,Polo rojo - M,1,0,visible,,,taxable,1,30,,polo-rojo,Talla,M,1,0
+,variation,polo-rojo-l,Polo rojo - L,1,0,visible,,,taxable,1,30,,polo-rojo,Talla,L,1,0
+,variation,polo-rojo-xl,Polo rojo - XL,1,0,visible,,,taxable,1,30,,polo-rojo,Talla,XL,1,0
+,variation,polo-rojo-2xl,Polo rojo - 2XL,1,0,visible,,,taxable,1,30,,polo-rojo,Talla,2XL,1,0
+,variation,polo-rojo-3xl,Polo rojo - 3XL,1,0,visible,,,taxable,1,30,,polo-rojo,Talla,3XL,1,0
+,variable,chandal-oficial,Chándal oficial,1,0,visible,"Producto oficial del club, temporada 2026/27 «Nunca rendirse».","Ropa oficial del Club Balonmano Pozuelo de Calatrava, temporada 2026/27. Consulta la guía de tallas antes de comprar.",taxable,1,,Ropa oficial,,Talla,"6XS, 5XS, 4XS, 3XS, 2XS, XS, S, M, L, XL, 2XL, 3XL",1,0
+,variation,chandal-oficial-6xs,Chándal oficial - 6XS,1,0,visible,,,taxable,1,50,,chandal-oficial,Talla,6XS,1,0
+,variation,chandal-oficial-5xs,Chándal oficial - 5XS,1,0,visible,,,taxable,1,50,,chandal-oficial,Talla,5XS,1,0
+,variation,chandal-oficial-4xs,Chándal oficial - 4XS,1,0,visible,,,taxable,1,50,,chandal-oficial,Talla,4XS,1,0
+,variation,chandal-oficial-3xs,Chándal oficial - 3XS,1,0,visible,,,taxable,1,50,,chandal-oficial,Talla,3XS,1,0
+,variation,chandal-oficial-2xs,Chándal oficial - 2XS,1,0,visible,,,taxable,1,50,,chandal-oficial,Talla,2XS,1,0
+,variation,chandal-oficial-xs,Chándal oficial - XS,1,0,visible,,,taxable,1,50,,chandal-oficial,Talla,XS,1,0
+,variation,chandal-oficial-s,Chándal oficial - S,1,0,visible,,,taxable,1,50,,chandal-oficial,Talla,S,1,0
+,variation,chandal-oficial-m,Chándal oficial - M,1,0,visible,,,taxable,1,50,,chandal-oficial,Talla,M,1,0
+,variation,chandal-oficial-l,Chándal oficial - L,1,0,visible,,,taxable,1,50,,chandal-oficial,Talla,L,1,0
+,variation,chandal-oficial-xl,Chándal oficial - XL,1,0,visible,,,taxable,1,50,,chandal-oficial,Talla,XL,1,0
+,variation,chandal-oficial-2xl,Chándal oficial - 2XL,1,0,visible,,,taxable,1,50,,chandal-oficial,Talla,2XL,1,0
+,variation,chandal-oficial-3xl,Chándal oficial - 3XL,1,0,visible,,,taxable,1,50,,chandal-oficial,Talla,3XL,1,0
+,variable,camiseta-entrenamiento-raglan,Camiseta entrenamiento raglán,1,0,visible,"Producto oficial del club, temporada 2026/27 «Nunca rendirse».","Ropa oficial del Club Balonmano Pozuelo de Calatrava, temporada 2026/27. Consulta la guía de tallas antes de comprar.",taxable,1,,Ropa oficial,,Talla,"7/8 XS, 5/6 XS, 4/3 XS, 2XS, XS, S, M, L, XL, 2XL, 3XL",1,0
+,variation,camiseta-entrenamiento-raglan-7-8-xs,Camiseta entrenamiento raglán - 7/8 XS,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento-raglan,Talla,7/8 XS,1,0
+,variation,camiseta-entrenamiento-raglan-5-6-xs,Camiseta entrenamiento raglán - 5/6 XS,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento-raglan,Talla,5/6 XS,1,0
+,variation,camiseta-entrenamiento-raglan-4-3-xs,Camiseta entrenamiento raglán - 4/3 XS,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento-raglan,Talla,4/3 XS,1,0
+,variation,camiseta-entrenamiento-raglan-2xs,Camiseta entrenamiento raglán - 2XS,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento-raglan,Talla,2XS,1,0
+,variation,camiseta-entrenamiento-raglan-xs,Camiseta entrenamiento raglán - XS,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento-raglan,Talla,XS,1,0
+,variation,camiseta-entrenamiento-raglan-s,Camiseta entrenamiento raglán - S,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento-raglan,Talla,S,1,0
+,variation,camiseta-entrenamiento-raglan-m,Camiseta entrenamiento raglán - M,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento-raglan,Talla,M,1,0
+,variation,camiseta-entrenamiento-raglan-l,Camiseta entrenamiento raglán - L,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento-raglan,Talla,L,1,0
+,variation,camiseta-entrenamiento-raglan-xl,Camiseta entrenamiento raglán - XL,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento-raglan,Talla,XL,1,0
+,variation,camiseta-entrenamiento-raglan-2xl,Camiseta entrenamiento raglán - 2XL,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento-raglan,Talla,2XL,1,0
+,variation,camiseta-entrenamiento-raglan-3xl,Camiseta entrenamiento raglán - 3XL,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento-raglan,Talla,3XL,1,0
+,variable,sudadera-oficial,Sudadera oficial,1,0,visible,"Producto oficial del club, temporada 2026/27 «Nunca rendirse».","Ropa oficial del Club Balonmano Pozuelo de Calatrava, temporada 2026/27. Consulta la guía de tallas antes de comprar.",taxable,1,,Ropa oficial,,Talla,"6XS, 5XS, 4XS, 3XS, 2XS, XS, S, M, L, XL, 2XL, 3XL",1,0
+,variation,sudadera-oficial-6xs,Sudadera oficial - 6XS,1,0,visible,,,taxable,1,35,,sudadera-oficial,Talla,6XS,1,0
+,variation,sudadera-oficial-5xs,Sudadera oficial - 5XS,1,0,visible,,,taxable,1,35,,sudadera-oficial,Talla,5XS,1,0
+,variation,sudadera-oficial-4xs,Sudadera oficial - 4XS,1,0,visible,,,taxable,1,35,,sudadera-oficial,Talla,4XS,1,0
+,variation,sudadera-oficial-3xs,Sudadera oficial - 3XS,1,0,visible,,,taxable,1,35,,sudadera-oficial,Talla,3XS,1,0
+,variation,sudadera-oficial-2xs,Sudadera oficial - 2XS,1,0,visible,,,taxable,1,35,,sudadera-oficial,Talla,2XS,1,0
+,variation,sudadera-oficial-xs,Sudadera oficial - XS,1,0,visible,,,taxable,1,35,,sudadera-oficial,Talla,XS,1,0
+,variation,sudadera-oficial-s,Sudadera oficial - S,1,0,visible,,,taxable,1,35,,sudadera-oficial,Talla,S,1,0
+,variation,sudadera-oficial-m,Sudadera oficial - M,1,0,visible,,,taxable,1,35,,sudadera-oficial,Talla,M,1,0
+,variation,sudadera-oficial-l,Sudadera oficial - L,1,0,visible,,,taxable,1,35,,sudadera-oficial,Talla,L,1,0
+,variation,sudadera-oficial-xl,Sudadera oficial - XL,1,0,visible,,,taxable,1,35,,sudadera-oficial,Talla,XL,1,0
+,variation,sudadera-oficial-2xl,Sudadera oficial - 2XL,1,0,visible,,,taxable,1,35,,sudadera-oficial,Talla,2XL,1,0
+,variation,sudadera-oficial-3xl,Sudadera oficial - 3XL,1,0,visible,,,taxable,1,35,,sudadera-oficial,Talla,3XL,1,0
+,variable,camiseta-entrenamiento,Camiseta entrenamiento,1,0,visible,"Producto oficial del club, temporada 2026/27 «Nunca rendirse».","Ropa oficial del Club Balonmano Pozuelo de Calatrava, temporada 2026/27. Consulta la guía de tallas antes de comprar.",taxable,1,,Ropa oficial,,Talla,"7/8 XS, 5/6 XS, 4/3 XS, 2XS, XS, S, M, L, XL, 2XL, 3XL",1,0
+,variation,camiseta-entrenamiento-7-8-xs,Camiseta entrenamiento - 7/8 XS,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento,Talla,7/8 XS,1,0
+,variation,camiseta-entrenamiento-5-6-xs,Camiseta entrenamiento - 5/6 XS,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento,Talla,5/6 XS,1,0
+,variation,camiseta-entrenamiento-4-3-xs,Camiseta entrenamiento - 4/3 XS,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento,Talla,4/3 XS,1,0
+,variation,camiseta-entrenamiento-2xs,Camiseta entrenamiento - 2XS,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento,Talla,2XS,1,0
+,variation,camiseta-entrenamiento-xs,Camiseta entrenamiento - XS,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento,Talla,XS,1,0
+,variation,camiseta-entrenamiento-s,Camiseta entrenamiento - S,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento,Talla,S,1,0
+,variation,camiseta-entrenamiento-m,Camiseta entrenamiento - M,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento,Talla,M,1,0
+,variation,camiseta-entrenamiento-l,Camiseta entrenamiento - L,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento,Talla,L,1,0
+,variation,camiseta-entrenamiento-xl,Camiseta entrenamiento - XL,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento,Talla,XL,1,0
+,variation,camiseta-entrenamiento-2xl,Camiseta entrenamiento - 2XL,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento,Talla,2XL,1,0
+,variation,camiseta-entrenamiento-3xl,Camiseta entrenamiento - 3XL,1,0,visible,,,taxable,1,25,,camiseta-entrenamiento,Talla,3XL,1,0
+,variable,camiseta-iberdrola-roja,Camiseta Iberdrola (roja),1,0,visible,"Producto oficial del club, temporada 2026/27 «Nunca rendirse».","Ropa oficial del Club Balonmano Pozuelo de Calatrava, temporada 2026/27. Consulta la guía de tallas antes de comprar. Se puede personalizar con nombre y número por 2 € más: indícalo en las notas del pedido.",taxable,1,,Ropa oficial,,Talla,"XS, S, M, L, XL, 2XL",1,0
+,variation,camiseta-iberdrola-roja-xs,Camiseta Iberdrola (roja) - XS,1,0,visible,,,taxable,1,30,,camiseta-iberdrola-roja,Talla,XS,1,0
+,variation,camiseta-iberdrola-roja-s,Camiseta Iberdrola (roja) - S,1,0,visible,,,taxable,1,30,,camiseta-iberdrola-roja,Talla,S,1,0
+,variation,camiseta-iberdrola-roja-m,Camiseta Iberdrola (roja) - M,1,0,visible,,,taxable,1,30,,camiseta-iberdrola-roja,Talla,M,1,0
+,variation,camiseta-iberdrola-roja-l,Camiseta Iberdrola (roja) - L,1,0,visible,,,taxable,1,30,,camiseta-iberdrola-roja,Talla,L,1,0
+,variation,camiseta-iberdrola-roja-xl,Camiseta Iberdrola (roja) - XL,1,0,visible,,,taxable,1,30,,camiseta-iberdrola-roja,Talla,XL,1,0
+,variation,camiseta-iberdrola-roja-2xl,Camiseta Iberdrola (roja) - 2XL,1,0,visible,,,taxable,1,30,,camiseta-iberdrola-roja,Talla,2XL,1,0
+,variable,camiseta-iberdrola-rosa,Camiseta Iberdrola (rosa),1,0,visible,"Producto oficial del club, temporada 2026/27 «Nunca rendirse».","Ropa oficial del Club Balonmano Pozuelo de Calatrava, temporada 2026/27. Consulta la guía de tallas antes de comprar. Se puede personalizar con nombre y número por 2 € más: indícalo en las notas del pedido.",taxable,1,,Ropa oficial,,Talla,"XS, S, M, L, XL, 2XL",1,0
+,variation,camiseta-iberdrola-rosa-xs,Camiseta Iberdrola (rosa) - XS,1,0,visible,,,taxable,1,30,,camiseta-iberdrola-rosa,Talla,XS,1,0
+,variation,camiseta-iberdrola-rosa-s,Camiseta Iberdrola (rosa) - S,1,0,visible,,,taxable,1,30,,camiseta-iberdrola-rosa,Talla,S,1,0
+,variation,camiseta-iberdrola-rosa-m,Camiseta Iberdrola (rosa) - M,1,0,visible,,,taxable,1,30,,camiseta-iberdrola-rosa,Talla,M,1,0
+,variation,camiseta-iberdrola-rosa-l,Camiseta Iberdrola (rosa) - L,1,0,visible,,,taxable,1,30,,camiseta-iberdrola-rosa,Talla,L,1,0
+,variation,camiseta-iberdrola-rosa-xl,Camiseta Iberdrola (rosa) - XL,1,0,visible,,,taxable,1,30,,camiseta-iberdrola-rosa,Talla,XL,1,0
+,variation,camiseta-iberdrola-rosa-2xl,Camiseta Iberdrola (rosa) - 2XL,1,0,visible,,,taxable,1,30,,camiseta-iberdrola-rosa,Talla,2XL,1,0
+,variable,camiseta-primera-nacional-blanca,Camiseta Primera Nacional (blanca),1,0,visible,"Producto oficial del club, temporada 2026/27 «Nunca rendirse».","Ropa oficial del Club Balonmano Pozuelo de Calatrava, temporada 2026/27. Consulta la guía de tallas antes de comprar. Se puede personalizar con nombre y número por 2 € más: indícalo en las notas del pedido.",taxable,1,,Ropa oficial,,Talla,"7/8 XS, 5/6 XS, 4/3 XS, 2XS, XS, S, M, L, XL, 2XL, 3XL",1,0
+,variation,camiseta-primera-nacional-blanca-7-8-xs,Camiseta Primera Nacional (blanca) - 7/8 XS,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-blanca,Talla,7/8 XS,1,0
+,variation,camiseta-primera-nacional-blanca-5-6-xs,Camiseta Primera Nacional (blanca) - 5/6 XS,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-blanca,Talla,5/6 XS,1,0
+,variation,camiseta-primera-nacional-blanca-4-3-xs,Camiseta Primera Nacional (blanca) - 4/3 XS,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-blanca,Talla,4/3 XS,1,0
+,variation,camiseta-primera-nacional-blanca-2xs,Camiseta Primera Nacional (blanca) - 2XS,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-blanca,Talla,2XS,1,0
+,variation,camiseta-primera-nacional-blanca-xs,Camiseta Primera Nacional (blanca) - XS,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-blanca,Talla,XS,1,0
+,variation,camiseta-primera-nacional-blanca-s,Camiseta Primera Nacional (blanca) - S,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-blanca,Talla,S,1,0
+,variation,camiseta-primera-nacional-blanca-m,Camiseta Primera Nacional (blanca) - M,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-blanca,Talla,M,1,0
+,variation,camiseta-primera-nacional-blanca-l,Camiseta Primera Nacional (blanca) - L,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-blanca,Talla,L,1,0
+,variation,camiseta-primera-nacional-blanca-xl,Camiseta Primera Nacional (blanca) - XL,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-blanca,Talla,XL,1,0
+,variation,camiseta-primera-nacional-blanca-2xl,Camiseta Primera Nacional (blanca) - 2XL,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-blanca,Talla,2XL,1,0
+,variation,camiseta-primera-nacional-blanca-3xl,Camiseta Primera Nacional (blanca) - 3XL,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-blanca,Talla,3XL,1,0
+,variable,camiseta-primera-nacional-roja,Camiseta Primera Nacional (roja),1,0,visible,"Producto oficial del club, temporada 2026/27 «Nunca rendirse».","Ropa oficial del Club Balonmano Pozuelo de Calatrava, temporada 2026/27. Consulta la guía de tallas antes de comprar. Se puede personalizar con nombre y número por 2 € más: indícalo en las notas del pedido.",taxable,1,,Ropa oficial,,Talla,"7/8 XS, 5/6 XS, 4/3 XS, 2XS, XS, S, M, L, XL, 2XL, 3XL",1,0
+,variation,camiseta-primera-nacional-roja-7-8-xs,Camiseta Primera Nacional (roja) - 7/8 XS,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-roja,Talla,7/8 XS,1,0
+,variation,camiseta-primera-nacional-roja-5-6-xs,Camiseta Primera Nacional (roja) - 5/6 XS,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-roja,Talla,5/6 XS,1,0
+,variation,camiseta-primera-nacional-roja-4-3-xs,Camiseta Primera Nacional (roja) - 4/3 XS,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-roja,Talla,4/3 XS,1,0
+,variation,camiseta-primera-nacional-roja-2xs,Camiseta Primera Nacional (roja) - 2XS,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-roja,Talla,2XS,1,0
+,variation,camiseta-primera-nacional-roja-xs,Camiseta Primera Nacional (roja) - XS,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-roja,Talla,XS,1,0
+,variation,camiseta-primera-nacional-roja-s,Camiseta Primera Nacional (roja) - S,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-roja,Talla,S,1,0
+,variation,camiseta-primera-nacional-roja-m,Camiseta Primera Nacional (roja) - M,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-roja,Talla,M,1,0
+,variation,camiseta-primera-nacional-roja-l,Camiseta Primera Nacional (roja) - L,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-roja,Talla,L,1,0
+,variation,camiseta-primera-nacional-roja-xl,Camiseta Primera Nacional (roja) - XL,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-roja,Talla,XL,1,0
+,variation,camiseta-primera-nacional-roja-2xl,Camiseta Primera Nacional (roja) - 2XL,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-roja,Talla,2XL,1,0
+,variation,camiseta-primera-nacional-roja-3xl,Camiseta Primera Nacional (roja) - 3XL,1,0,visible,,,taxable,1,30,,camiseta-primera-nacional-roja,Talla,3XL,1,0
