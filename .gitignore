@@ -1,0 +1,17 @@
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Datos de una instalación concreta: nunca van al repositorio
+wp-config.php
+.env
+*.sql
+*.log
+
+# Temporales
+node_modules/
+cache/
+*.tmp

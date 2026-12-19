@@ -1,0 +1,38 @@
+{
+ "altas": [
+  {
+   "nombre": "Sol Azcune",
+   "club": "Elda Prestigio"
+  },
+  {
+   "nombre": "Sofía Ballada",
+   "club": "Balonmano Zuazo Femenino"
+  },
+  {
+   "nombre": "Lucía Chumillas",
+   "club": "Grafometal Sporting La Rioja"
+  },
+  {
+   "nombre": "Lucía Dalle Crode",
+   "club": "Handball Erice (Italia)"
+  }
+ ],
+ "bajas": [
+  {
+   "nombre": "Noelia Domínguez",
+   "club": "BM T-Maravilla Melilla"
+  },
+  {
+   "nombre": "Selena Maitini",
+   "club": "Schär Colores Zaragoza"
+  },
+  {
+   "nombre": "Catalina Moreno",
+   "club": "BM Bolaños"
+  },
+  {
+   "nombre": "Tamara Kostic",
+   "club": ""
+  }
+ ]
+}

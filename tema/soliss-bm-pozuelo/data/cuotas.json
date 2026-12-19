@@ -1,0 +1,21 @@
+{
+    "cuotas": [
+        {
+            "nombre": "General",
+            "precio": 52.42,
+            "nota": "Por temporada",
+            "destacada": true
+        },
+        {
+            "nombre": "Joven",
+            "precio": 31.45,
+            "nota": "De 18 a 25 años"
+        },
+        {
+            "nombre": "Jubilados",
+            "precio": 41.94,
+            "nota": "Por temporada"
+        }
+    ],
+    "aviso": "Importes que muestra Cluber al darte de alta (noviembre de 2026). El alta es para mayores de edad."
+}

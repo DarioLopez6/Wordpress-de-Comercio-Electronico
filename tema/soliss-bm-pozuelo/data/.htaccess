@@ -1,0 +1,7 @@
+# Estos archivos solo los lee el tema: no se sirven por la web
+<IfModule mod_authz_core.c>
+Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+Deny from all
+</IfModule>

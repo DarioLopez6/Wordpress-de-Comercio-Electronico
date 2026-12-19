@@ -1,0 +1,26 @@
+[
+ {
+  "sku": "apoyo-voz",
+  "nombre": "Apoyo Voz",
+  "precio": "5",
+  "archivo": "apoyo-voz-2026-27.zip",
+  "corto": "Para quien anima desde la grada: carnet digital y fondo de pantalla.",
+  "texto": "Pon tu voz al servicio de la cantera. Te llevas el carnet digital «Voz de la Marea Espartana» y el fondo de pantalla «Orgullo espartano»."
+ },
+ {
+  "sku": "apoyo-corazon",
+  "nombre": "Apoyo Corazón",
+  "precio": "10",
+  "archivo": "apoyo-corazon-2026-27.zip",
+  "corto": "Para quien lo siente de verdad: diploma con tu nombre y tres fondos de pantalla.",
+  "texto": "Para quien lleva al club en el corazón. Te llevas el diploma «Corazón de la Marea Espartana», con espacio para tu nombre, y los tres fondos de pantalla del club."
+ },
+ {
+  "sku": "apoyo-leyenda",
+  "nombre": "Apoyo Leyenda",
+  "precio": "25",
+  "archivo": "apoyo-leyenda-2026-27.zip",
+  "corto": "Para quien quiere dejar huella: diploma, tres fondos y los 18 cromos de la plantilla.",
+  "texto": "Para quien quiere dejar huella en la cantera. Te llevas el diploma «Leyenda de la Marea Espartana», con espacio para tu nombre, los tres fondos de pantalla y la colección completa de 18 cromos digitales."
+ }
+]

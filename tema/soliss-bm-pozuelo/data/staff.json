@@ -1,0 +1,32 @@
+[
+ {
+  "rol": "Entrenador · Oficial",
+  "nombre": "Eusebio Angulo",
+  "foto": "eusebio-angulo.jpg"
+ },
+ {
+  "rol": "Segundo entrenador",
+  "nombre": "Javier López",
+  "foto": "javier-lopez.jpg"
+ },
+ {
+  "rol": "Entrenadora de porteras",
+  "nombre": "Marijana Ašanin",
+  "foto": "marijana-asannin.jpg"
+ },
+ {
+  "rol": "Preparador físico",
+  "nombre": "Santiago Muñoz",
+  "foto": "santiago-munoz.jpg"
+ },
+ {
+  "rol": "Ayudante de entrenadores",
+  "nombre": "Sergio González",
+  "foto": "sergio-gonzalez.jpg"
+ },
+ {
+  "rol": "Oficial",
+  "nombre": "Fabián Laguna",
+  "foto": ""
+ }
+]

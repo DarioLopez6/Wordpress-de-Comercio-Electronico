@@ -1,0 +1,216 @@
+{
+ "stats": [
+  [
+   "2007",
+   "Fundación"
+  ],
+  [
+   "+300",
+   "Deportistas"
+  ],
+  [
+   "3",
+   "Equipos nacionales"
+  ],
+  [
+   "14",
+   "Escuelas deportivas"
+  ]
+ ],
+ "timeline": [
+  [
+   "2007",
+   "Fundación del club.",
+   0
+  ],
+  [
+   "2015",
+   "<b>Campeonas de España Cadete Femenino</b> en Sagunto (Valencia).",
+   1
+  ],
+  [
+   "2016",
+   "Ascenso del Senior Femenino a División de Honor Plata: primera vez en una liga de categoría nacional.",
+   0
+  ],
+  [
+   "2017",
+   "<b>Campeonas de España Juvenil Femenino</b> en Zarautz (Guipúzcoa).",
+   1
+  ],
+  [
+   "2018",
+   "Primera edición de la Spartan Handball Cup.",
+   0
+  ],
+  [
+   "2021",
+   "Subcampeonas de España Juvenil Femenino en Torrevieja (Alicante).",
+   0
+  ],
+  [
+   "2022",
+   "<b>Temporada histórica:</b> campeonas del Grupo D de División de Honor Plata, fase de ascenso a Liga Guerreras Iberdrola, ascenso a División de Honor Oro, ascenso del equipo masculino a Primera Nacional, campeonas de España Juvenil Femenino en Valencia y debut en la Copa de S.M. la Reina.",
+   1
+  ],
+  [
+   "2023",
+   "Terceras de España Infantil Femenino.",
+   0
+  ],
+  [
+   "2026",
+   "<b>Ascenso a la Liga Guerreras Iberdrola</b>, la máxima categoría del balonmano femenino español: el primer equipo femenino de la región en lograrlo.",
+   2
+  ]
+ ],
+ "logros_base": [
+  "3 campeonatos nacionales",
+  "1 subcampeonato nacional",
+  "1 tercer puesto nacional",
+  "9 fases finales de campeonatos de España",
+  "28 sectores nacionales",
+  "20 campeonatos regionales"
+ ],
+ "logros_absoluta": [
+  "Ascenso a División de Honor Plata Femenina (2016)",
+  "Ascenso a Primera Nacional Masculina (2022)",
+  "Ascenso a División de Honor Oro Femenina (2022)",
+  "Fase de ascenso a Liga Guerreras Iberdrola (2022)",
+  "Ascenso a Liga Guerreras Iberdrola (2026)"
+ ],
+ "meritos": [
+  [
+   "2016",
+   "La Real Federación Española de Balonmano premia al club con la Placa al Mérito Deportivo en los Premios Nacionales de Balonmano, por su trabajo con el deporte base."
+  ],
+  [
+   "2017",
+   "Placa al Mérito Deportivo de la Junta de Comunidades de Castilla-La Mancha, en su categoría «Mujer y Deporte», por ser una entidad promotora del deporte femenino."
+  ],
+  [
+   "2018",
+   "El equipo Senior Femenino recibe el premio «Reconocidos 2018, modalidad Estudiante» del Consejo Social de la UCLM, por compaginar el deporte de alto rendimiento con los estudios universitarios."
+  ],
+  [
+   "2021",
+   "La UCLM concede al club el premio Deporte a la Promoción de los Valores Sociales en el Deporte, destacando su compromiso en el medio rural."
+  ]
+ ],
+ "temporada_2526": [
+  [
+   "Juvenil femenino",
+   "Final Four y tercer puesto regional"
+  ],
+  [
+   "Infantil masculino",
+   "Tercer puesto regional"
+  ],
+  [
+   "Alevín femenino",
+   "Segundo puesto provincial y fase regional"
+  ],
+  [
+   "Primer equipo",
+   "Ascenso a la Liga Guerreras Iberdrola"
+  ]
+ ],
+ "academica": [
+  "Es el club con más jugadoras en la universidad: gran parte de las jugadoras del primer equipo cursa estudios en la UCLM.",
+  "Logros con la selección universitaria: subcampeonas de España (Granada 2022), subcampeonas del mundo (Kosovo 2022), campeonas de España (León 2023), terceras de España (Ciudad Real 2024), campeonas de España (Madrid 2025) y campeonas de España (Granada 2026)."
+ ],
+ "junta": [
+  [
+   "Presidente",
+   "Eusebio Angulo Sánchez-Herrera"
+  ],
+  [
+   "Vicepresidenta",
+   "Carmen Cabrera"
+  ],
+  [
+   "Secretaria",
+   "Mari Santos Ocaña"
+  ],
+  [
+   "Tesorera",
+   "Charo Izquierdo"
+  ],
+  [
+   "Vocales",
+   "Félix Triguero · Javier Bocharán · María Chipirra · Fabián Laguna · María Dolores Contreras · Maximiliano Vera · Javier López · José Alcázar · Vitorio · Eusebio Angulo Bocharán · Pilar Gracia · Mateo Sanz"
+  ]
+ ],
+ "organigrama": [
+  [
+   "Liga Guerreras Iberdrola",
+   18,
+   "nacional"
+  ],
+  [
+   "Primera Nacional masculina",
+   18,
+   "nacional"
+  ],
+  [
+   "División de Honor Plata femenina",
+   17,
+   "nacional"
+  ],
+  [
+   "Territorial masculino",
+   20,
+   "regional"
+  ],
+  [
+   "Juvenil femenino",
+   18,
+   "regional"
+  ],
+  [
+   "Juvenil masculino",
+   19,
+   "regional"
+  ],
+  [
+   "Cadete femenino",
+   18,
+   "regional"
+  ],
+  [
+   "Cadete masculino",
+   18,
+   "regional"
+  ],
+  [
+   "Infantil femenino",
+   20,
+   "regional"
+  ],
+  [
+   "Infantil masculino",
+   21,
+   "regional"
+  ],
+  [
+   "Alevín femenino",
+   32,
+   "cantera"
+  ],
+  [
+   "Alevín masculino",
+   20,
+   "cantera"
+  ],
+  [
+   "Benjamín mixto",
+   34,
+   "cantera"
+  ],
+  [
+   "Prebenjamín mixto",
+   28,
+   "cantera"
+  ]
+ ]
+}

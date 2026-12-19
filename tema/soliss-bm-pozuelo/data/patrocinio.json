@@ -1,0 +1,91 @@
+[
+ {
+  "cat": "A",
+  "precio": "100 €",
+  "titulo": "Empresa socio protectora",
+  "items": [
+   "1 carnet de socio"
+  ]
+ },
+ {
+  "cat": "B",
+  "precio": "200 €",
+  "titulo": "Empresa socio protectora",
+  "items": [
+   "Presencia en redes sociales",
+   "2 carnets de socio"
+  ]
+ },
+ {
+  "cat": "C",
+  "precio": "400 €",
+  "titulo": "Servicios A y B",
+  "items": [
+   "Lona publicitaria en nuestro pabellón"
+  ]
+ },
+ {
+  "cat": "D",
+  "precio": "500 €",
+  "titulo": "Servicios A a C",
+  "items": [
+   "Presencia en las retransmisiones"
+  ]
+ },
+ {
+  "cat": "E",
+  "precio": "1.000 €",
+  "titulo": "Servicios A a D",
+  "items": [
+   "Acción del partido toda la temporada en División de Honor Plata Femenina o Primera Nacional Masculina (o 100 € por partido)"
+  ]
+ },
+ {
+  "cat": "F",
+  "precio": "3.000 €",
+  "titulo": "Servicios A a D",
+  "items": [
+   "Acción del partido toda la temporada en Liga Guerreras Iberdrola (o 200 € por partido)"
+  ]
+ },
+ {
+  "cat": "G",
+  "precio": "1.500 €",
+  "titulo": "Servicios A a D",
+  "items": [
+   "Aparecer en la camiseta de División de Honor Plata Femenina o Primera Nacional Masculina"
+  ]
+ },
+ {
+  "cat": "H",
+  "precio": "3.000 €",
+  "titulo": "Servicios A a D",
+  "items": [
+   "Aparecer en la camiseta de Liga Guerreras Iberdrola"
+  ]
+ },
+ {
+  "cat": "I",
+  "precio": "3.000 €",
+  "titulo": "Servicios A a D",
+  "items": [
+   "Naming del equipo juvenil femenino o juvenil masculino"
+  ]
+ },
+ {
+  "cat": "J",
+  "precio": "5.000 €",
+  "titulo": "Servicios A a D",
+  "items": [
+   "Naming del equipo de División de Honor Plata Femenina"
+  ]
+ },
+ {
+  "cat": "K",
+  "precio": "5.000 €",
+  "titulo": "Servicios A a D",
+  "items": [
+   "Naming del equipo de Primera Nacional Masculina"
+  ]
+ }
+]

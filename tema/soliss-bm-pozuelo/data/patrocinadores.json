@@ -1,0 +1,434 @@
+[
+ {
+  "nombre": "Ayuntamiento de Pozuelo de Calatrava",
+  "grupo": "inst",
+  "logo": "ayto-pozuelo.png",
+  "fondo_oscuro": false,
+  "url": "https://www.pozuelodecalatrava.es",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Diputación de Ciudad Real",
+  "grupo": "inst",
+  "logo": "diputacion.png",
+  "fondo_oscuro": false,
+  "url": "https://www.dipucr.es",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Junta de Comunidades de Castilla-La Mancha",
+  "grupo": "inst",
+  "logo": "jccm.png",
+  "fondo_oscuro": false,
+  "url": "https://www.castillalamancha.es",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Ayuntamiento de Carrión de Calatrava",
+  "grupo": "inst",
+  "logo": "ayto-carrion.svg",
+  "fondo_oscuro": false,
+  "url": "https://www.carriondecalatrava.es",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Turismo Castilla-La Mancha",
+  "grupo": "inst",
+  "logo": "turismo-clm.png",
+  "fondo_oscuro": false,
+  "url": "https://www.turismocastillalamancha.es",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Universidad de Castilla-La Mancha",
+  "grupo": "inst",
+  "logo": "uclm.png",
+  "fondo_oscuro": false,
+  "url": "https://www.uclm.es",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Campo de Calatrava",
+  "grupo": "inst",
+  "logo": "campo-de-calatrava.svg",
+  "fondo_oscuro": false,
+  "url": "https://campodecalatrava.com",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Calatrava Sabor",
+  "grupo": "inst",
+  "logo": "calatrava-sabor.png",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": true,
+  "oculto": true
+ },
+ {
+  "nombre": "Seguros Soliss",
+  "grupo": "emp",
+  "logo": "seguros-soliss.svg",
+  "fondo_oscuro": false,
+  "url": "https://www.soliss.es",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Sistemas Limobel",
+  "grupo": "emp",
+  "logo": "sistemas-limobel.svg",
+  "fondo_oscuro": true,
+  "url": "https://limobelinwo.com",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Cooperativa Nuestra Señora de los Santos",
+  "grupo": "emp",
+  "logo": "cooperativa.jpg",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Chacón Odontología",
+  "grupo": "emp",
+  "logo": "chacon-odontologia.png",
+  "fondo_oscuro": false,
+  "url": "https://chaconoi.com",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Profuegos",
+  "grupo": "emp",
+  "logo": "profuego.png",
+  "fondo_oscuro": false,
+  "url": "https://profuego.es",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Fisiomar",
+  "grupo": "emp",
+  "logo": "fisiomar.svg",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Stratio",
+  "grupo": "emp",
+  "logo": "stratio.png",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Restaurante La Laguna",
+  "grupo": "emp",
+  "logo": "la-laguna.png",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Cafetería Informática",
+  "grupo": "emp",
+  "logo": "cafeteria-informatica.svg",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Braulio Restaurante Corral",
+  "grupo": "emp",
+  "logo": "corralon.svg",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Restaurante Doña Croqueta",
+  "grupo": "emp",
+  "logo": "dona-croqueta.png",
+  "fondo_oscuro": false,
+  "url": "https://www.instagram.com/dona.croqueta/",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Trokanto",
+  "grupo": "emp",
+  "logo": "trokanto.svg",
+  "fondo_oscuro": false,
+  "url": "https://www.facebook.com/pages/El-Trokanto-Taberna-Selecta/241304909326373",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "El Pistachero",
+  "grupo": "emp",
+  "logo": "el-pistachero.svg",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Cardiorreal",
+  "grupo": "emp",
+  "logo": "cardiorreal.svg",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Mehr Komfort",
+  "grupo": "emp",
+  "logo": "mehr-komfort.svg",
+  "fondo_oscuro": false,
+  "url": "https://mehrkomfort.com",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Enermat Renovables",
+  "grupo": "emp",
+  "logo": "enermat.svg",
+  "fondo_oscuro": false,
+  "url": "https://www.enermat.es",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Mosquito",
+  "grupo": "emp",
+  "logo": "mosquito.svg",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Covirán",
+  "grupo": "emp",
+  "logo": "coviran.svg",
+  "fondo_oscuro": false,
+  "url": "https://www.coviran.es",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Origen Food",
+  "grupo": "emp",
+  "logo": "origen.png",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Soldamig",
+  "grupo": "emp",
+  "logo": "soldamig.svg",
+  "fondo_oscuro": false,
+  "url": "https://soldadurasmiguelturra.com",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Electricidad Nimón",
+  "grupo": "emp",
+  "logo": "nimon.svg",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Bodegas Lozano",
+  "grupo": "emp",
+  "logo": "bodegas-lozano.svg",
+  "fondo_oscuro": false,
+  "url": "https://www.bodegaslozano.com",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Garoc",
+  "grupo": "emp",
+  "logo": "garoc.svg",
+  "fondo_oscuro": false,
+  "url": "https://garoc.es",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Instalaciones Quijote",
+  "grupo": "emp",
+  "logo": "instalaciones-quijote.png",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "MF Team · Marco Fernández",
+  "grupo": "emp",
+  "logo": "mf-team.png",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Repoblaciones Pozuelo",
+  "grupo": "emp",
+  "logo": "repoblaciones-pozuelo.svg",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Farmacia Ldo. Pablo Sánchez Ruiz",
+  "grupo": "emp",
+  "logo": "farmacia-sanchez-ruiz.svg",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Farmacia Baquerizo",
+  "grupo": "emp",
+  "logo": "farmacia-baquerizo.png",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": true,
+  "oculto": true
+ },
+ {
+  "nombre": "Globalcaja",
+  "grupo": "emp",
+  "logo": "globalcaja.png",
+  "fondo_oscuro": true,
+  "url": "https://www.globalcaja.es",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "CristalBox",
+  "grupo": "emp",
+  "logo": "cristalbox.jpg",
+  "fondo_oscuro": false,
+  "url": "https://cristalbox.es",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "RentACar Ciudad Real",
+  "grupo": "emp",
+  "logo": "rentacar.svg",
+  "fondo_oscuro": false,
+  "url": "https://rentacarciudadreal.com",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Frutas Martín",
+  "grupo": "emp",
+  "logo": "frutas-martin.svg",
+  "fondo_oscuro": false,
+  "url": "",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Aries Ciudad Real",
+  "grupo": "emp",
+  "logo": "aries.jpg",
+  "fondo_oscuro": false,
+  "url": "https://renaultariesciudadreal.com",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Aquilice",
+  "grupo": "emp",
+  "logo": "aquilice.png",
+  "fondo_oscuro": false,
+  "url": "https://aquilice.com",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "Femagas",
+  "grupo": "emp",
+  "logo": "femagas.png",
+  "fondo_oscuro": true,
+  "url": "https://www.femagas.com",
+  "revisar": false,
+  "oculto": false
+ },
+ {
+  "nombre": "El Chico Asador",
+  "grupo": "emp",
+  "logo": "el-chico.svg",
+  "fondo_oscuro": false,
+  "url": "https://www.instagram.com/asador_elchico/",
+  "revisar": true,
+  "oculto": true
+ },
+ {
+  "nombre": "Hyundai Agritrasa",
+  "grupo": "emp",
+  "logo": "hyundai-agritasa.svg",
+  "fondo_oscuro": false,
+  "url": "https://grupoagritrasa.com",
+  "revisar": true,
+  "oculto": true
+ },
+ {
+  "nombre": "la Caixa",
+  "grupo": "emp",
+  "logo": "la-caixa.svg",
+  "fondo_oscuro": false,
+  "url": "https://www.caixabank.es",
+  "revisar": true,
+  "oculto": true
+ },
+ {
+  "nombre": "Canal Pozuelo",
+  "grupo": "emp",
+  "logo": "canal-pozuelo.svg",
+  "fondo_oscuro": false,
+  "url": "https://www.canalpozuelo.es",
+  "revisar": true,
+  "oculto": true
+ },
+ {
+  "nombre": "Natly",
+  "grupo": "emp",
+  "logo": "natly.svg",
+  "fondo_oscuro": false,
+  "url": "https://natly.eu",
+  "revisar": true,
+  "oculto": true
+ }
+]

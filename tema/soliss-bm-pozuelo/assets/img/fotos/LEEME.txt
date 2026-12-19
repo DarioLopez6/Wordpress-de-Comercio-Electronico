@@ -1,0 +1,21 @@
+Fotos de las páginas. Se detectan solas por el nombre del archivo (.jpg, .png o .webp).
+
+De dónde sale cada una (todas de fuentes del propio club)
+- Drive del club (posado 2026/27, @dariavisual): cabecera, primera-posado, primera-celebra, posado-*.
+- Dosier del club: portada, cabecera-cantera, club-equipo-grada, socios-grada, equipo-primera, equipo-reg, equipo-cantera, club-hospital,
+  club-violencia-genero, club-campeonas-2017, club-universidad, club-spartan-grupo, cantera-campus, cantera-teatro, reg-cadete-fem (2015),
+  reg-infantil-fem (2023), reg-infantil-masc, cantera-alevin-fem, galeria-*.
+- Instagram oficial (@bmpozuelocva): club-pabellon-carrion, equipo-masc, reg-juvenil-fem, reg-juvenil-masc, noticia-primera-victoria (foto de
+  @dariavisual), noticia-limobel-moguer, noticia-socios, cartel-*.
+- YouTube oficial (@bmpozuelocva): club-pabellon-espartanas, partido-espartanas, equipo-filial, cantera-benjamin, club-spartan-partido,
+  patro-retransmision, noticia-zona-mixta, noticia-spartan-presentacion, noticia-fiesta-ascenso, noticia-paseo-campeonas.
+La segunda foto de cada jugadora está en assets/img/plantilla/alt/ con el mismo nombre de archivo que la primera (600 x 800 px).
+Los carteles de partido están en assets/img/carteles/ y los trofeos en assets/img/trofeos/.
+
+Pendientes (tarjeta con un lema hasta que pongas el archivo):
+reg-territorial-masc, reg-cadete-masc, cantera-alevin-masc, cantera-prebenjamin   Foto de equipo, de frente, con la camiseta del club
+Mejorables cuando haya foto mejor: equipo-filial (fotograma de vídeo) y las dos fachadas de los pabellones (ahora se ven por dentro).
+
+"portada" es el fondo de la portada y "cabecera" el de las cabeceras de las demás páginas. Cantera y Regionales usan "cabecera-cantera"
+(si se quita ese archivo, usan "cabecera").
+Tamaño recomendado: 1600-1920 px de ancho y menos de 400 KB. Formato horizontal (4:3 o 16:9).

@@ -1,0 +1,431 @@
+/* =====================================================================
+   Diseño propio para móvil y tablet (v1.12)
+   - html.dv-m: móvil (pantalla de menos de 768 px, o teléfono táctil aunque esté en horizontal)
+   - html.dv-t: tablet táctil (de 768 a 1366 px)
+   Las dos clases las pone el script del <head> (header.php). En escritorio no se pone ninguna,
+   así que nada de este archivo le afecta: el escritorio se ve igual que antes.
+   ===================================================================== */
+
+/* Piezas que solo existen en móvil y tablet */
+.tabbar,.mx,.sch-m{display:none}
+
+/* =====================================================================
+   MÓVIL
+   ===================================================================== */
+.dv-m{--pad:16px;--alto-barra:56px;--alto-tabs:62px}
+.dv-m body{padding-bottom:calc(var(--alto-tabs) + env(safe-area-inset-bottom,0px))}
+.dv-m .w{padding:0 var(--pad)}
+.dv-m section{padding:34px 0}
+.dv-m h2{font-size:1.8rem;line-height:1}
+.dv-m .sec-h{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:12px;margin-bottom:16px}
+.dv-m .sec-h h2{font-size:1.75rem}
+.dv-m .sec-h .lk{max-width:8.5em;white-space:normal;text-align:right;line-height:1.25;font-size:.72rem;padding-bottom:3px}
+.dv-m .lead{font-size:.95rem}
+
+/* ---------- Barra superior: una sola fila ---------- */
+/* Sin desenfoque de fondo: si no, el menú y el buscador (fijos) se colocarían respecto a la cabecera y no a la pantalla */
+.dv-m header{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:var(--bg)!important}
+.dv-m header .hi{min-height:var(--alto-barra);padding:0 12px;gap:10px;flex-wrap:nowrap}
+.dv-m header .lg{gap:8px;flex:0 1 auto;min-width:0}
+.dv-m header .lg .lb{width:38px;height:38px;flex:0 0 38px}
+.dv-m header .lg .lbi{width:38px;height:38px}
+.dv-m header .lg .lt{display:block!important;font-size:1.02rem;line-height:.95;white-space:nowrap}
+.dv-m header .lg .lt span{display:block}
+.dv-m .acw{padding:0;margin-left:auto;flex-direction:row;gap:0}
+.dv-m .acw .ac{gap:6px}
+.dv-m .ac2,.dv-m #bg,.dv-m .ac .cta-s{display:none!important}
+.dv-m .ac .ib{width:40px;height:40px;border-radius:10px}
+.dv-m .ac .cta-e{padding:9px 13px;font-size:.82rem}
+@media(max-width:359px){.dv-m header .lg .lt{display:none!important}}
+
+/* ---------- Menú «Más»: pantalla completa entre la barra superior y las pestañas ---------- */
+.dv-m header nav{position:fixed!important;top:calc(var(--alto-barra) + env(safe-area-inset-top,0px))!important;bottom:calc(var(--alto-tabs) + env(safe-area-inset-bottom,0px));left:0;right:0;max-height:none!important;display:none;overflow-y:auto;overscroll-behavior:contain;padding:14px var(--pad) 22px!important;background:var(--bg)!important;border-top:1px solid var(--bd);box-shadow:none!important;z-index:80}
+.dv-m header nav.open{display:block;animation:dvSube .22s cubic-bezier(.22,1,.36,1)}
+@keyframes dvSube{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.dv-m.menu-on body{overflow:hidden}
+.dv-m header nav>ul{display:flex;flex-direction:column;gap:6px}
+.dv-m header nav>ul>li>a{display:flex!important;align-items:center;justify-content:space-between;padding:15px 16px!important;margin:0!important;font-size:1.02rem!important;letter-spacing:.03em;background:var(--cd)!important;border:1px solid var(--bd);border-radius:12px!important}
+.dv-m header nav>ul>li>a::after{content:"›"!important;position:static!important;display:block!important;width:auto!important;height:auto!important;background:none!important;transform:none!important;color:var(--mu);font-size:1.3rem;line-height:1}
+.dv-m header nav .dd{display:grid!important;grid-template-columns:1fr 1fr;gap:6px;position:static!important;margin:6px 0 4px!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;opacity:1!important;visibility:visible!important;transform:none!important}
+.dv-m header nav .dd a{display:block;padding:10px 12px!important;border:1px solid var(--bd);border-radius:10px;background:var(--sf);font-size:.92rem;line-height:1.15}
+.dv-m header nav .dd a small{display:block;margin-top:2px;font-size:.72rem;color:var(--mu)}
+.dv-m header nav>ul>li.mcta{display:block!important;order:-1;margin:0 0 6px!important}
+.dv-m header nav>ul>li.mcta>a{justify-content:center!important;background:var(--rd)!important;border-color:var(--rd)!important;color:#fff!important;font-size:1rem!important}
+.dv-m header nav>ul>li.mcta>a::after{content:none!important}
+.dv-m header nav>ul>li.mx{display:block;margin-top:14px}
+.dv-m .mx-r{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.dv-m .mx-r{gap:7px;flex-wrap:nowrap}
+.dv-m .mx-r .si{width:40px;height:40px;flex:0 0 40px;border-radius:10px;border:1px solid var(--bd);color:var(--tx);background:var(--cd)}
+.dv-m .mx-r .lsw{margin:0}
+.dv-m .mx-r .si.th,.dv-m .mx-r .si.lang{border-radius:50%}
+.dv-m .mx-r .ac2-sep{height:24px;margin:0 4px}
+.dv-m .mx small{display:block;margin:0 0 8px;color:var(--mu);font-size:.78rem}
+
+/* ---------- Pestañas de abajo ---------- */
+.dv-m .tabbar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:90;height:calc(var(--alto-tabs) + env(safe-area-inset-bottom,0px));padding:0 4px env(safe-area-inset-bottom,0px);background:var(--hd);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--bd)}
+.dv-m .tabbar a,.dv-m .tabbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:0;border:0;background:none;color:var(--mu);font:700 .72rem 'Barlow Condensed',sans-serif;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.dv-m .tabbar .on,.dv-m.menu-on .tabbar .tb-mas{color:var(--rd)}
+.dv-m.menu-on .tabbar a.on{color:var(--mu)}
+.dv-m .tabbar svg{width:24px;height:24px}
+
+/* ---------- Aviso de cookies y avisos: por encima de las pestañas ---------- */
+.dv-m .ck{left:10px!important;right:10px!important;bottom:calc(var(--alto-tabs) + 10px + env(safe-area-inset-bottom,0px))!important;max-width:none!important}
+.dv-m .toast{bottom:calc(var(--alto-tabs) + 14px + env(safe-area-inset-bottom,0px))!important}
+
+/* ---------- Portada ---------- */
+.dv-m .hero{min-height:0;padding:96px 0 116px;background-position:center,58% 80%}
+.dv-m .hero-tag{max-width:none;background:none;border:0;padding:0}
+.dv-m .hero-tag h1{font-size:2.45rem;line-height:.98;margin:10px 0 0;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.dv-m .sbw{margin-top:-92px;position:relative;z-index:2}
+.dv-m .sb{border-radius:16px;border-top-width:4px}
+.dv-m .sb-i{display:grid;grid-template-columns:1fr;gap:14px;padding:16px}
+.dv-m .sb-l{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px}
+.dv-m .sb-l .k{flex:1 0 100%;font-size:.7rem}
+.dv-m .sb-l h3{margin:0;font-size:1.25rem}
+.dv-m .sb-l .bd{margin:0}
+.dv-m .sb-c{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:6px}
+.dv-m .sb-t{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:.86rem;line-height:1.15}
+.dv-m .sb-t .rcw.big{width:46px;height:46px}
+.dv-m .sb-m strong{font-size:2.1rem}
+.dv-m .sb-r{display:flex!important;flex-direction:column;gap:10px}
+.dv-m .sb-r p{justify-content:center;margin:0}
+.dv-m .sb-r .btn{width:100%;padding:13px 14px}
+
+/* Últimos resultados: fila que se desliza con el dedo, sin moverse sola */
+.dv-m .tk{margin-top:22px;padding:0;align-items:stretch}
+.dv-m .tk .l{display:flex;align-items:center;margin:0;padding:0 10px;border-radius:0;font-size:.72rem;line-height:1.05;max-width:86px;white-space:normal}
+.dv-m .tk>div{overflow-x:auto!important;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.dv-m .tk>div::-webkit-scrollbar{display:none}
+.dv-m .tt{animation:none!important;gap:8px;padding:9px 10px;width:max-content}
+.dv-m .tt [aria-hidden="true"]{display:none}
+.dv-m .tt span{scroll-snap-align:start;padding:6px 10px;border-radius:8px;background:rgba(255,255,255,.14);font-size:.8rem;white-space:nowrap}
+
+/* Carruseles: lo que en escritorio va en rejilla, aquí se desliza de lado y se ve asomar la siguiente tarjeta */
+.dv-m .gr.pcs.tres,.dv-m #he,.dv-m .ags{display:flex!important;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--pad);margin:0 calc(var(--pad) * -1);padding:2px var(--pad) 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.dv-m .gr.pcs.tres::-webkit-scrollbar,.dv-m #he::-webkit-scrollbar,.dv-m .ags::-webkit-scrollbar{display:none}
+.dv-m .gr.pcs.tres>*,.dv-m #he>*,.dv-m .ags>*{scroll-snap-align:start;flex:0 0 auto}
+.dv-m .gr.pcs.tres .pcard{width:78%;min-height:210px;padding:18px}
+.dv-m #he .pcard{width:58%;min-height:250px;padding:16px}
+.dv-m .ags .ag{width:74%}
+.dv-m .pcard b{font-size:1.5rem}
+
+/* Próximos partidos: filas compactas */
+.dv-m .fxs{gap:8px}
+.dv-m .fx{display:grid!important;grid-template-columns:50px minmax(0,1fr) auto;grid-template-areas:"d t t" "d i b";gap:6px 12px;align-items:center;padding:12px 12px 12px 10px;border-left-width:5px}
+.dv-m .fx-d{grid-area:d;align-self:stretch;display:flex;flex-direction:column;align-items:center;justify-content:center;border-right:1px solid var(--bd);padding-right:8px}
+.dv-m .fx-d b{font-size:1.7rem;line-height:1}
+.dv-m .fx-d span{font-size:.72rem}
+.dv-m .fx-d small{font-size:.66rem}
+.dv-m .fx-t{grid-area:t;display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"h m" "a m";gap:4px 10px;align-items:center;justify-items:stretch}
+.dv-m .fx-team{grid-area:h;display:flex!important;align-items:center;gap:8px;justify-content:flex-start!important;text-align:left!important;min-width:0}
+.dv-m .fx-team.r{grid-area:a;flex-direction:row-reverse;justify-content:flex-end!important}
+.dv-m .fx-team b{font-size:.9rem;line-height:1.15;white-space:normal;min-width:0;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.dv-m .fx-team .rcw.big{width:26px;height:26px;flex:0 0 26px}
+.dv-m .fx-m{grid-area:m}
+.dv-m .fx-m strong{font-size:1.15rem;padding:6px 10px;min-width:0}
+.dv-m .fx-i{grid-area:i;display:block;font-size:.74rem;line-height:1.35;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dv-m .fx-i span{display:inline}
+.dv-m .fx-i span+span::before{content:" · "}
+.dv-m .fx-i span svg{display:none}
+.dv-m .fx-i em{display:block;margin-top:1px}
+.dv-m .fx-b{grid-area:b;display:flex;gap:6px;justify-content:flex-end}
+.dv-m .fx-b .btn.sm{padding:8px 10px;font-size:.74rem}
+
+/* Últimas noticias: la primera grande y las demás en lista con foto pequeña */
+.dv-m #hn{display:flex!important;flex-direction:column;gap:10px}
+.dv-m #hn .nw .nt{height:190px}
+.dv-m #hn .nw:not(:first-child){display:grid;grid-template-columns:108px minmax(0,1fr);align-items:stretch}
+.dv-m #hn .nw:not(:first-child) .nt{height:auto;min-height:96px}
+.dv-m #hn .nw:not(:first-child) .nt .bd{display:none}
+.dv-m #hn .nw:not(:first-child) .nb{padding:10px 12px}
+.dv-m #hn .nw:not(:first-child) .nb h3{font-size:1rem;line-height:1.1;margin:2px 0 0}
+.dv-m #hn .nw:not(:first-child) .nb p,.dv-m #hn .nw:not(:first-child) .nb>b{display:none}
+
+/* Síguenos: una fila de botones cuadrados, sin repetir los nombres */
+.dv-m .redes{display:flex!important;justify-content:space-between;gap:8px}
+.dv-m .redes>*{flex:1;display:flex!important;justify-content:center;padding:12px 0!important;min-height:0}
+.dv-m .redes>* div,.dv-m .redes>* small,.dv-m .redes>* b{display:none!important}
+.dv-m .redes .si.big{width:44px;height:44px;border-radius:10px}
+
+/* ---------- Pie ---------- */
+.dv-m footer{padding:34px 0 20px}
+.dv-m footer .fg{grid-template-columns:1fr!important;gap:22px;text-align:left}
+.dv-m footer .fb{flex-direction:column;align-items:flex-start;gap:10px}
+.dv-m footer .fb span:last-child{display:flex;flex-wrap:wrap;gap:6px 14px}
+.dv-m footer .fb a{margin:0!important}
+/* Enlaces del pie (1.12.8): cada grupo en líneas que se parten, como los enlaces legales */
+.dv-m footer .fnav{grid-template-columns:1fr;gap:16px}
+.dv-m footer .fnav h4{margin-bottom:2px}
+.dv-m footer .fnav ul{display:flex;flex-wrap:wrap;gap:0 18px}
+.dv-m footer .fnav a{margin:0;padding:6px 0}
+.dv-m footer .fmar .fsoc{margin-top:14px}
+
+/* ---------- Cabeceras de página y pestañas de equipos ---------- */
+.dv-m .pgh{padding:30px 0 24px}
+.dv-m .pgh h1{font-size:2.2rem;line-height:.98}
+.dv-m .pgh p{font-size:.95rem}
+.dv-m .crumb{font-size:.74rem}
+.dv-m .eqn,.dv-m .catf{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;gap:8px;margin:0 calc(var(--pad) * -1);padding:12px var(--pad) 4px;scrollbar-width:none}
+.dv-m .eqn::-webkit-scrollbar,.dv-m .catf::-webkit-scrollbar{display:none}
+.dv-m .eqn .btn,.dv-m .catf .btn{flex:0 0 auto;white-space:nowrap}
+
+/* ---------- Rejillas generales: una columna salvo donde caben dos ---------- */
+.dv-m .gr.dos,.dv-m .gr.tres,.dv-m .two{grid-template-columns:1fr!important}
+.dv-m .gr.cuatro,.dv-m .gr.cinco{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px}
+.dv-m .cd{padding:16px}
+.dv-m .cd.nw,.dv-m .cd.pc{padding:0}
+
+/* Plantilla: dos por fila */
+.dv-m .plg{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px}
+.dv-m .plg .pc h4{font-size:.95rem}
+
+/* Clasificación: solo lo importante (puesto, equipo, puntos, jugados y diferencia) */
+.dv-m .std th:nth-child(5),.dv-m .std td:nth-child(5),
+.dv-m .std th:nth-child(6),.dv-m .std td:nth-child(6),
+.dv-m .std th:nth-child(7),.dv-m .std td:nth-child(7),
+.dv-m .std th:nth-child(8),.dv-m .std td:nth-child(8),
+.dv-m .std th:nth-child(9),.dv-m .std td:nth-child(9){display:none}
+.dv-m .std{font-size:.86rem;min-width:0!important;width:100%}
+.dv-m .std td,.dv-m .std th{padding:9px 6px!important}
+.dv-m .std .tmn{white-space:normal;line-height:1.15}
+
+/* ---------- Más carruseles: bandas de fotos, vitrina, méritos, vídeos, apoyos y productos relacionados ---------- */
+.dv-m .gr.dos:has(>.cd>.fotos3),.dv-m .zbs,.dv-m .vit,.dv-m .vds,.dv-m .gr.cuatro:has(>.cd>.bd.o),.dv-m #apoyo .pgr,.dv-m .related ul.products,.dv-m .upsells ul.products{display:flex!important;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--pad);margin-left:calc(var(--pad) * -1)!important;margin-right:calc(var(--pad) * -1)!important;padding:2px var(--pad) 8px!important;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.dv-m .zbs::-webkit-scrollbar,.dv-m .vit::-webkit-scrollbar,.dv-m .vds::-webkit-scrollbar,.dv-m .gr.cuatro:has(>.cd>.bd.o)::-webkit-scrollbar,.dv-m #apoyo .pgr::-webkit-scrollbar,.dv-m .related ul.products::-webkit-scrollbar{display:none}
+.dv-m .gr.dos:has(>.cd>.fotos3)>*,.dv-m .zbs>*,.dv-m .vit>*,.dv-m .vds>*,.dv-m .gr.cuatro:has(>.cd>.bd.o)>*,.dv-m #apoyo .pgr>*,.dv-m .related ul.products>*,.dv-m .upsells ul.products>*{flex:0 0 auto!important;scroll-snap-align:start;margin:0!important}
+.dv-m .gr.dos:has(>.cd>.fotos3)>.cd{width:86%}
+.dv-m .gr.dos:has(>.cd>.fotos3)::-webkit-scrollbar{display:none}
+.dv-m .zbs>.zb{width:82%;height:230px}
+.dv-m .zbs>.zb.v{width:56%;height:300px}
+.dv-m .zbs>.zb img{width:100%;height:100%;object-fit:cover}
+.dv-m .vit>*{width:44%}
+.dv-m .vds>.vd{width:80%}
+.dv-m .gr.cuatro:has(>.cd>.bd.o)>.cd{width:78%}
+.dv-m #apoyo .pgr>li,.dv-m .related ul.products>li,.dv-m .upsells ul.products>li{width:62%!important;float:none!important}
+
+/* ---------- Filtros en una sola fila que se desliza ---------- */
+.dv-m .row.fl,.dv-m #nf,.dv-m .cal-leg{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;gap:8px;margin:0 calc(var(--pad) * -1) 14px!important;padding:2px var(--pad) 4px!important;scrollbar-width:none}
+.dv-m .row.fl::-webkit-scrollbar,.dv-m #nf::-webkit-scrollbar,.dv-m .cal-leg::-webkit-scrollbar{display:none}
+.dv-m .row.fl>*,.dv-m #nf>*,.dv-m .cal-leg>*{flex:0 0 auto;white-space:nowrap}
+
+/* ---------- Noticias (archivo): la primera grande y las demás en lista ---------- */
+.dv-m #nw{display:flex!important;flex-direction:column;gap:10px}
+.dv-m #nw .nw .nt{height:190px}
+.dv-m #nw .nw:not(:first-child){display:grid;grid-template-columns:108px minmax(0,1fr);align-items:stretch}
+.dv-m #nw .nw:not(:first-child) .nt{height:auto;min-height:96px;font-size:1.4rem}
+.dv-m #nw .nw:not(:first-child) .nt .bd{display:none}
+.dv-m #nw .nw:not(:first-child) .nt .nt-m{font-size:1.5rem;left:8px;bottom:8px}
+.dv-m #nw .nw:not(:first-child) .nb{padding:10px 12px}
+.dv-m #nw .nw:not(:first-child) .nb h3{font-size:1rem;line-height:1.1;margin:2px 0 0}
+.dv-m #nw .nw:not(:first-child) .nb p,.dv-m #nw .nw:not(:first-child) .nb>b{display:none}
+
+/* ---------- El club ---------- */
+.dv-m .st{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px 10px}
+.dv-m .gr.org{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px}
+.dv-m .gr.org .cd{padding:10px 6px}
+.dv-m .gr.org .num{font-size:1.6rem!important}
+.dv-m .gr.org .cd span{font-size:.72rem;line-height:1.15}
+.dv-m .gr.cinco>.tile{padding:14px}
+
+/* ---------- Equipos: datos 2×2, jugadoras y cuerpo técnico a tres por fila ---------- */
+.dv-m .gr.dos.datos{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px}
+.dv-m .gr.dos.datos .cd{padding:12px!important}
+.dv-m .plg,.dv-m .plg.staff{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px}
+.dv-m .plg .pc .b{padding:8px 4px 10px}
+.dv-m .plg .pc h4{font-size:.8rem;line-height:1.05}
+.dv-m .plg .pc small{font-size:.68rem;line-height:1.15;display:block}
+.dv-m .plg .pc .dz{font-size:.7rem;padding:2px 6px;top:6px;left:6px}
+.dv-m .plg .pc .pcx{font-size:.66rem}
+.dv-m .gr.tres>.cd{padding:14px}
+
+/* ---------- Socios: las tres cuotas juntas ---------- */
+.dv-m .gr.tres.cuo-g{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px}
+.dv-m .cuo-g .cd{padding:12px 6px!important}
+.dv-m .cuo-g .cd b,.dv-m .cuo-g .cd strong{font-size:1.25rem}
+
+/* ---------- Patrocinadores: los cuatro datos en 2×2 ---------- */
+.dv-m .gr:has(>.cd>.num):not(.org):not(.pasos):not(#pa){grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px}
+.dv-m .gr:has(>.cd>.f){grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px}
+.dv-m .gr:has(>.cd>.f)>.cd{padding:14px 10px}
+
+/* ---------- Equipos regionales: la tarjeta que queda sola, centrada y del mismo tamaño ---------- */
+.dv-m .gr.cats>.cd:last-child:nth-child(odd){grid-column:4/span 6}
+
+/* ---------- Cantera: el horario día a día en vez de la tabla de cinco columnas ---------- */
+.dv-m .tw:has(>.sch){display:none}
+.dv-m .sch-m{display:grid;gap:10px}
+.dv-m .sch-d{background:var(--cd);border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.dv-m .sch-d>b{display:block;font:800 .95rem 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em;margin-bottom:8px}
+.dv-m .sch-d:not(:has(ul)){display:flex;justify-content:space-between;align-items:center;gap:10px}
+.dv-m .sch-d:not(:has(ul))>b{margin:0}
+.dv-m .sch-d>.mu{font-size:.86rem}
+.dv-m .sch-d ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.dv-m .sch-d li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:10px;margin:0;padding:0;font-size:.88rem;line-height:1.35}
+.dv-m .sch-d li::before{content:none}
+.dv-m .sch-d time{font-weight:800;color:var(--rd);font-variant-numeric:tabular-nums}
+
+/* ---------- Pie: el nombre del club junto al escudo ---------- */
+.dv-m footer .lg .lt{display:block!important}
+
+/* ---------- Redes y blog: publicaciones en rejilla de dos, como en Instagram ---------- */
+.dv-m .gr.feed{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px}
+.dv-m .gr.feed .fd .fd-i .si{width:28px;height:28px;top:8px;left:8px}
+.dv-m .gr.feed .fd p{padding:8px 10px 2px;font-size:.8rem;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.dv-m .gr.feed .fd small{padding:0 10px 10px;font-size:.62rem}
+
+/* ---------- Tienda: tarjetas sin la lista de tallas (están en la ficha) ---------- */
+.dv-m .pcd-t,.dv-m .pcd-d{display:none!important}
+.dv-m ul.products.pgr{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.dv-m .pcd-b{padding:10px 10px 12px!important}
+.dv-m .pcd-b h3{font-size:.92rem!important}
+.dv-m .pcd .btn{padding:9px 8px!important;font-size:.76rem!important}
+.dv-m .pgal-t{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;gap:8px;scrollbar-width:none}
+.dv-m .pgal-t::-webkit-scrollbar{display:none}
+.dv-m .pgal-t button{flex:0 0 64px}
+
+/* ---------- Calendario: mes compacto con puntos ---------- */
+.dv-m .cd-d{min-height:50px!important;padding:4px 3px!important;gap:2px}
+.dv-m .cal-g .ev{height:5px!important;font-size:0!important;padding:0!important;margin:2px 0 0!important;border-radius:3px}
+.dv-m .calg-b>div{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.dv-m .calg-b>div>span{flex:1 0 100%}
+
+/* ---------- Resultados por jornada: un equipo por línea y el marcador a la derecha ---------- */
+.dv-m .jr{padding:12px 14px!important}
+.dv-m .jr .tw{border:0;overflow:visible}
+.dv-m .jr .std,.dv-m .jr .std tbody{display:block}
+.dv-m .jr .std tr{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"l s" "v f";gap:3px 10px;padding:9px 0;border-bottom:1px solid var(--bd)}
+.dv-m .jr .std tr:last-child{border-bottom:0}
+.dv-m .jr .std td{padding:0!important;border:0!important;display:flex;align-items:center;gap:6px}
+.dv-m .jr .std td:nth-child(1){grid-area:l}
+.dv-m .jr .std td:nth-child(2){grid-area:s;justify-content:flex-end;font-size:1rem}
+.dv-m .jr .std td:nth-child(3){grid-area:v}
+.dv-m .jr .std td:nth-child(4){grid-area:f;justify-content:flex-end}
+.dv-m .jr .std tr.us{background:rgba(181,18,27,.08);border-radius:8px;margin:0 -8px;padding:9px 8px}
+.dv-m .jr .std tr.us td{font-weight:700;background:none!important}
+
+/* =====================================================================
+   TABLET
+   ===================================================================== */
+.dv-t{--pad:24px}
+.dv-t .w{padding:0 var(--pad)}
+.dv-t section{padding:48px 0}
+
+/* Cabecera: barra con todo a la vista y el menú como pestañas debajo (sin hamburguesa) */
+.dv-t header .hi{flex-wrap:wrap;min-height:0;padding:10px var(--pad) 0;gap:10px 14px}
+.dv-t header .lg .lt{display:block!important}
+.dv-t #bg{display:none!important}
+.dv-t .acw{flex-direction:row;align-items:center;gap:12px;padding:0}
+.dv-t .ac .cta-s{display:inline-flex!important}
+.dv-t .ac2 .si:not(.th):not(.lang),.dv-t .ac2-sep{display:none}
+.dv-t header nav{position:static!important;order:3;flex:1 0 100%;display:block!important;max-height:none!important;overflow:visible!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;margin:0 calc(var(--pad) * -1)}
+.dv-t header nav>ul{display:flex!important;flex-direction:row!important;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 var(--pad);border-top:1px solid var(--bd)}
+.dv-t header nav>ul::-webkit-scrollbar{display:none}
+.dv-t header nav>ul>li{flex:0 0 auto;position:static}
+.dv-t header nav>ul>li>a{padding:14px 12px!important;margin:0!important;background:none!important;border-radius:0!important;font-size:.86rem!important;white-space:nowrap}
+.dv-t header nav .dd,.dv-t header nav>ul>li.mcta,.dv-t header nav>ul>li.mx{display:none!important}
+.dv-t header nav>ul{justify-content:space-between}
+.dv-t header nav>ul>li>a{padding:13px 8px!important;font-size:.82rem!important;letter-spacing:.04em}
+.dv-t header nav>ul>li>a::after{left:8px!important;right:8px!important;bottom:6px!important}
+.dv-t .ac .ib{width:40px;height:40px}
+
+/* ---------- Portada ---------- */
+.dv-t .hero{padding:100px 0 210px}
+.dv-t .hero-tag{max-width:560px;background:none;border:0;padding:0}
+.dv-t .hero .hero-tag h1{font-size:3rem;line-height:.98;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.dv-t .sbw{margin-top:-120px}
+.dv-t .sb-i{display:grid!important;grid-template-columns:150px minmax(0,1fr) 200px!important;gap:16px;align-items:center;padding:20px 22px}
+.dv-t .sb-r{display:flex!important;flex-direction:column;gap:10px}
+.dv-t .sb-r p{margin:0}
+.dv-t .sb-r .btn{width:100%;padding:12px 10px}
+.dv-t .sb-m strong{font-size:2.3rem}
+.dv-t .tk{margin-top:26px}
+.dv-t .gr.pcs.tres{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px}
+.dv-t .gr.pcs.tres .pcard{min-height:250px;padding:18px}
+.dv-t .pcard b{font-size:1.35rem}
+/* Próximos partidos: filas compactas en dos columnas */
+.dv-t .fxs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.dv-t .fx{display:grid!important;grid-template-columns:52px minmax(0,1fr) auto;grid-template-areas:"d t t" "d i b";gap:6px 12px;align-items:center;padding:12px 12px 12px 10px;border-left-width:5px}
+.dv-t .fx-d{grid-area:d;align-self:stretch;display:flex;flex-direction:column;align-items:center;justify-content:center;border-right:1px solid var(--bd);padding-right:8px}
+.dv-t .fx-d b{font-size:1.7rem;line-height:1}
+.dv-t .fx-t{grid-area:t;display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"h m" "a m";gap:4px 10px;align-items:center}
+.dv-t .fx-team{grid-area:h;display:flex!important;align-items:center;gap:8px;justify-content:flex-start!important;text-align:left!important;min-width:0}
+.dv-t .fx-team.r{grid-area:a;flex-direction:row-reverse;justify-content:flex-end!important}
+.dv-t .fx-team b{font-size:.9rem;line-height:1.15;white-space:normal;min-width:0;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.dv-t .fx-team .rcw.big{width:26px;height:26px;flex:0 0 26px}
+.dv-t .fx-m{grid-area:m}
+.dv-t .fx-m strong{font-size:1.15rem;padding:6px 10px;min-width:0}
+.dv-t .fx-i{grid-area:i;display:block;font-size:.74rem;line-height:1.35;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dv-t .fx-i span{display:inline}
+.dv-t .fx-i span+span::before{content:" · "}
+.dv-t .fx-i span svg{display:none}
+.dv-t .fx-i em{display:block;margin-top:1px}
+.dv-t .fx-b{grid-area:b;display:flex;gap:6px;justify-content:flex-end}
+.dv-t .fx-b .btn.sm{padding:8px 10px;font-size:.74rem}
+/* Noticias a tres, equipos a cinco, redes en una fila */
+.dv-t #hn,.dv-t #nw{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px}
+.dv-t #hn .nt,.dv-t #nw .nt{height:150px}
+.dv-t #hn .nb h3,.dv-t #nw .nb h3{font-size:1rem}
+.dv-t #he{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:10px}
+.dv-t #he .pcard{min-height:250px;padding:14px}
+.dv-t #he .pcard b{font-size:1.05rem}
+.dv-t #he .pcard span{font-size:.62rem}
+.dv-t .redes{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:10px}
+.dv-t .redes>*{flex-direction:column;text-align:center;gap:8px;padding:14px 8px!important}
+.dv-t .redes small{display:none}
+
+/* ---------- Filtros y pestañas de equipos: una fila que se desliza ---------- */
+.dv-t .eqn,.dv-t .catf,.dv-t .row.fl,.dv-t #nf{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;gap:8px;scrollbar-width:none;padding-bottom:4px}
+.dv-t .eqn::-webkit-scrollbar,.dv-t .catf::-webkit-scrollbar,.dv-t .row.fl::-webkit-scrollbar,.dv-t #nf::-webkit-scrollbar{display:none}
+.dv-t .eqn>*,.dv-t .catf>*,.dv-t .row.fl>*,.dv-t #nf>*{flex:0 0 auto;white-space:nowrap}
+
+/* ---------- Tienda a tres columnas, tarjetas sin la lista de tallas ---------- */
+.dv-t ul.products.pgr{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important}
+.dv-t ul.products.pgr.n3{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.dv-t .pcd-t{display:none!important}
+.dv-t .related ul.products,.dv-t .upsells ul.products{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+
+/* ---------- Redes y blog: publicaciones a tres ---------- */
+.dv-t .gr.feed{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px}
+.dv-t .gr.feed .fd p{font-size:.86rem;padding:10px 12px 2px}
+.dv-t .gr.feed .fd small{padding:0 12px 12px}
+
+/* ---------- El club: méritos a dos columnas sin texto apretado, organigrama a cinco ---------- */
+.dv-t .gr.cuatro:has(>.cd>.bd.o){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.dv-t .gr.org{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:10px}
+.dv-t .vit{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+
+/* ---------- Socios y patrocinadores ---------- */
+.dv-t .cuo-g{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.dv-t .gr:has(>.cd>.num):not(.org):not(.pasos):not(#pa){grid-template-columns:repeat(4,minmax(0,1fr))!important}
+.dv-t .gr.tres.pasos{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.dv-t .gr:has(>.cd>.f){grid-template-columns:repeat(4,minmax(0,1fr))!important}
+.dv-t #p-contacto .gr.redes>a:last-child:nth-child(odd){grid-column:auto}
+
+/* ---------- Equipos: tres y dos, como en escritorio; regionales cuatro y tres ---------- */
+.dv-t .eqs{grid-template-columns:repeat(6,minmax(0,1fr))}
+.dv-t .eqs>.cd{grid-column:span 2}
+.dv-t .eqs>.cd:nth-child(4),.dv-t .eqs>.cd:nth-child(5){grid-column:span 3}
+.dv-t .gr.cats>.cd{grid-column:span 3}
+.dv-t .gr.cats>.cd:nth-child(n+5){grid-column:span 4}
+
+/* ---------- Clasificación: los nombres largos bajan de línea en vez de ensanchar la tabla ---------- */
+.dv-t .std .tmn{white-space:normal;line-height:1.2}
+
+/* ---------- Ficha de producto: foto a la izquierda y compra a la derecha ---------- */
+.dv-t .single-product .woo div.product{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.dv-t .pgal-t{flex-wrap:nowrap;gap:8px}
+.dv-t .pgal-t button{flex:0 1 62px;width:auto;height:auto;aspect-ratio:1;min-width:0}
+
+/* ---------- Pie: marca y contacto arriba, los enlaces en tres columnas debajo (1.12.8) ---------- */
+.dv-t footer .fg{grid-template-columns:minmax(0,1fr) auto!important;gap:32px 48px}
+.dv-t footer .fnav{grid-column:1/-1;grid-row:2}
+
+/* ---------- Avisos por encima de todo ---------- */
+.dv-t .ck{max-width:560px}
+
+/* Aviso de cookies de Complianz: por encima de la barra de pestañas, como el aviso del tema */
+.dv-m #cmplz-cookiebanner-container .cmplz-cookiebanner{left:10px!important;right:10px!important;width:auto!important;bottom:calc(var(--alto-tabs) + 10px + env(safe-area-inset-bottom,0px))!important;max-height:calc(100dvh - var(--alto-tabs) - 30px)!important}
+
+/* Modelo de formulario de desistimiento */
+.dv-m .dsf{padding:16px}
+.dv-m .dsf .row .btn{flex:1 1 100%}
