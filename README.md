@@ -342,7 +342,7 @@ WordPress estaba en inglés al activar WooCommerce. Cambia el idioma en **Ajuste
 
 <br>
 
-El tema ya trae un aviso de cookies propio, y con él la web funciona. La web original usa además [Complianz](https://es.wordpress.org/plugins/complianz-gdpr/) (probado con la 7.5.9), que escribe sola la política de cookies. Si lo activas, el aviso del tema se retira.
+El tema ya trae su aviso y su política de cookies, y con ellos la web está completa. La web original usa además [Complianz](https://es.wordpress.org/plugins/complianz-gdpr/) (probado con la 7.5.9), que sustituye el aviso del tema y redacta la política. La lista de cookies se rellena a mano, así que actívalo solo si vas a completarla.
 
 1. Instala y activa **Complianz | GDPR/CCPA Cookie Consent**. A la primera ventana, responde **No, gracias**.
 2. En **Complianz → Asistente**, contesta así:
@@ -359,8 +359,10 @@ El tema ya trae un aviso de cookies propio, y con él la web funciona. La web or
    | Redes sociales, publicidad y comentarios | No |
    | Crear las páginas propuestas y enlazarlas en el menú | No: la web ya las tiene |
 
-3. En **Páginas → Política de cookies**, deja un solo bloque **Shortcode** con `[cmplz-document type="cookie-statement" region="eu"]`.
-4. En **Complianz → Banner de consentimiento**, pon los textos y los colores de la web:
+3. En **Complianz → Asistente → Consentimiento → Cookiedatabase.org**, elige **es** y añade los servicios y sus cookies, con la caducidad y la función de cada una. Puedes copiarlas de la política de cookies de [la web en un archivo](#ver-la-web-sin-instalar-nada). Hasta que las añadas, el apartado «Cookies usadas» sale vacío.
+4. En **Complianz → Ajustes → APIs**, pulsa **Guardar**. Así la política no dice que está sin sincronizar con cookiedatabase.org.
+5. En **Páginas → Política de cookies**, deja un solo bloque **Shortcode** con `[cmplz-document type="cookie-statement" region="eu"]`.
+6. En **Complianz → Banner de consentimiento**, pon los textos y los colores de la web:
 
    | Elemento | Texto | Color |
    |---|---|---|
