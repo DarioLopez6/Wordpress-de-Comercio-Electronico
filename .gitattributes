@@ -1,0 +1,2 @@
+# Los textos se guardan y se descargan siempre con saltos de línea LF
+* text=auto eol=lf
