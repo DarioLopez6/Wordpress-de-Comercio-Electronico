@@ -1,0 +1,418 @@
+[
+    {
+        "id": 1,
+        "title": "Formulario de contacto",
+        "status": "published",
+        "appearance_settings": null,
+        "form_fields": {
+            "fields": [
+                {
+                    "index": 0,
+                    "element": "input_name",
+                    "attributes": {
+                        "name": "names",
+                        "data-type": "name-element",
+                        "autocomplete": ""
+                    },
+                    "settings": {
+                        "container_class": "",
+                        "admin_field_label": "Nombre y apellidos",
+                        "conditional_logics": {
+                            "type": "any",
+                            "status": false,
+                            "conditions": [
+                                {
+                                    "field": "",
+                                    "value": "",
+                                    "operator": ""
+                                }
+                            ],
+                            "condition_groups": [
+                                {
+                                    "rules": [
+                                        {
+                                            "field": "",
+                                            "value": "",
+                                            "operator": ""
+                                        }
+                                    ],
+                                    "title": "",
+                                    "isEditingTitle": false,
+                                    "isPreviewOpen": false,
+                                    "isGroupOpen": true
+                                }
+                            ]
+                        },
+                        "label_placement": ""
+                    },
+                    "fields": {
+                        "first_name": {
+                            "element": "input_text",
+                            "attributes": {
+                                "type": "text",
+                                "name": "first_name",
+                                "value": "",
+                                "id": "",
+                                "class": "",
+                                "placeholder": "Nombre"
+                            },
+                            "settings": {
+                                "container_class": "",
+                                "label": "Nombre",
+                                "help_message": "",
+                                "visible": true,
+                                "validation_rules": {
+                                    "required": {
+                                        "value": true,
+                                        "message": "Este campo es obligatorio",
+                                        "global": false,
+                                        "global_message": "Este campo es obligatorio"
+                                    }
+                                },
+                                "conditional_logics": []
+                            },
+                            "editor_options": {
+                                "template": "inputText"
+                            }
+                        },
+                        "middle_name": {
+                            "element": "input_text",
+                            "attributes": {
+                                "type": "text",
+                                "name": "middle_name",
+                                "value": "",
+                                "id": "",
+                                "class": "",
+                                "placeholder": "",
+                                "required": false
+                            },
+                            "settings": {
+                                "container_class": "",
+                                "label": "Middle Name",
+                                "help_message": "",
+                                "error_message": "",
+                                "visible": false,
+                                "validation_rules": {
+                                    "required": {
+                                        "value": false,
+                                        "message": "Este campo es obligatorio",
+                                        "global": false,
+                                        "global_message": "Este campo es obligatorio"
+                                    }
+                                },
+                                "conditional_logics": []
+                            },
+                            "editor_options": {
+                                "template": "inputText"
+                            }
+                        },
+                        "last_name": {
+                            "element": "input_text",
+                            "attributes": {
+                                "type": "text",
+                                "name": "last_name",
+                                "value": "",
+                                "id": "",
+                                "class": "",
+                                "placeholder": "Apellidos",
+                                "required": false
+                            },
+                            "settings": {
+                                "container_class": "",
+                                "label": "Apellidos",
+                                "help_message": "",
+                                "error_message": "",
+                                "visible": true,
+                                "validation_rules": {
+                                    "required": {
+                                        "value": true,
+                                        "message": "Este campo es obligatorio",
+                                        "global": false,
+                                        "global_message": "Este campo es obligatorio"
+                                    }
+                                },
+                                "conditional_logics": []
+                            },
+                            "editor_options": {
+                                "template": "inputText"
+                            }
+                        }
+                    },
+                    "editor_options": {
+                        "title": "Name Fields",
+                        "element": "name-fields",
+                        "icon_class": "ff-edit-name",
+                        "template": "nameFields"
+                    },
+                    "uniqElKey": "el_1570866006692"
+                },
+                {
+                    "index": 1,
+                    "element": "input_email",
+                    "attributes": {
+                        "type": "email",
+                        "name": "email",
+                        "value": "",
+                        "id": "",
+                        "class": "",
+                        "placeholder": "Correo electrónico",
+                        "autocomplete": ""
+                    },
+                    "settings": {
+                        "container_class": "",
+                        "label": "Correo electrónico",
+                        "label_placement": "",
+                        "help_message": "",
+                        "admin_field_label": "",
+                        "validation_rules": {
+                            "required": {
+                                "value": true,
+                                "message": "Este campo es obligatorio",
+                                "global": false,
+                                "global_message": "Este campo es obligatorio"
+                            },
+                            "email": {
+                                "value": true,
+                                "message": "Este campo debe contener un correo electrónico válido",
+                                "global": false,
+                                "global_message": "Este campo debe contener un correo electrónico válido"
+                            }
+                        },
+                        "conditional_logics": [],
+                        "is_unique": "no",
+                        "unique_validation_message": "La dirección de correo electrónico debe ser única.",
+                        "prefix_label": "",
+                        "suffix_label": ""
+                    },
+                    "editor_options": {
+                        "title": "Email Address",
+                        "icon_class": "ff-edit-email",
+                        "template": "inputText"
+                    },
+                    "uniqElKey": "el_1570866012914"
+                },
+                {
+                    "index": 2,
+                    "element": "input_text",
+                    "attributes": {
+                        "type": "text",
+                        "name": "subject",
+                        "value": "",
+                        "class": "",
+                        "placeholder": "Asunto",
+                        "maxlength": "",
+                        "autocomplete": ""
+                    },
+                    "settings": {
+                        "container_class": "",
+                        "label": "Asunto",
+                        "label_placement": "",
+                        "admin_field_label": "Asunto",
+                        "help_message": "",
+                        "validation_rules": {
+                            "required": {
+                                "value": true,
+                                "message": "Este campo es obligatorio",
+                                "global": false,
+                                "global_message": "Este campo es obligatorio"
+                            }
+                        },
+                        "conditional_logics": {
+                            "type": "any",
+                            "status": false,
+                            "conditions": [
+                                {
+                                    "field": "",
+                                    "value": "",
+                                    "operator": ""
+                                }
+                            ]
+                        },
+                        "is_unique": "no",
+                        "unique_validation_message": "Este valor de campo debe ser único.",
+                        "prefix_label": "",
+                        "suffix_label": ""
+                    },
+                    "editor_options": {
+                        "title": "Simple Text",
+                        "icon_class": "ff-edit-text",
+                        "template": "inputText"
+                    },
+                    "uniqElKey": "el_1570878958648"
+                },
+                {
+                    "index": 3,
+                    "element": "textarea",
+                    "attributes": {
+                        "name": "message",
+                        "value": "",
+                        "id": "",
+                        "class": "",
+                        "placeholder": "Tu mensaje",
+                        "rows": 4,
+                        "cols": 2,
+                        "maxlength": "",
+                        "autocomplete": ""
+                    },
+                    "settings": {
+                        "container_class": "",
+                        "label": "Tu mensaje",
+                        "admin_field_label": "",
+                        "label_placement": "",
+                        "help_message": "",
+                        "validation_rules": {
+                            "required": {
+                                "value": true,
+                                "message": "Este campo es obligatorio",
+                                "global": false,
+                                "global_message": "Este campo es obligatorio"
+                            }
+                        },
+                        "conditional_logics": {
+                            "type": "any",
+                            "status": false,
+                            "conditions": [
+                                {
+                                    "field": "",
+                                    "value": "",
+                                    "operator": ""
+                                }
+                            ]
+                        },
+                        "prefix_label": "",
+                        "suffix_label": ""
+                    },
+                    "editor_options": {
+                        "title": "Text Area",
+                        "icon_class": "ff-edit-textarea",
+                        "template": "inputTextarea"
+                    },
+                    "uniqElKey": "el_1570879001207"
+                },
+                {
+                    "index": 10,
+                    "element": "gdpr_agreement",
+                    "attributes": {
+                        "type": "checkbox",
+                        "name": "gdpr-agreement",
+                        "value": false,
+                        "class": "ff_gdpr_field"
+                    },
+                    "settings": {
+                        "label": "Acuerdo del RGPD",
+                        "tnc_html": "He leído y acepto la <a href=\"/politica-de-privacidad/\" target=\"_blank\" rel=\"noopener\">política de privacidad</a>",
+                        "admin_field_label": "Acuerdo del RGPD",
+                        "has_checkbox": true,
+                        "container_class": "",
+                        "validation_rules": {
+                            "required": {
+                                "value": true,
+                                "message": "Este campo es obligatorio",
+                                "global_message": "Este campo es obligatorio",
+                                "global": true
+                            }
+                        },
+                        "required_field_message": "",
+                        "conditional_logics": {
+                            "type": "any",
+                            "status": false,
+                            "conditions": [
+                                {
+                                    "field": "",
+                                    "value": "",
+                                    "operator": ""
+                                }
+                            ],
+                            "condition_groups": [
+                                {
+                                    "rules": [
+                                        {
+                                            "field": "",
+                                            "value": "",
+                                            "operator": ""
+                                        }
+                                    ],
+                                    "title": "",
+                                    "isEditingTitle": false,
+                                    "isPreviewOpen": false,
+                                    "isGroupOpen": true
+                                }
+                            ]
+                        }
+                    },
+                    "editor_options": {
+                        "title": "Acuerdo del RGPD",
+                        "icon_class": "ff-edit-gdpr",
+                        "template": "termsCheckbox"
+                    },
+                    "uniqElKey": "el_179353547596822"
+                }
+            ],
+            "submitButton": {
+                "uniqElKey": "el_1524065200616",
+                "element": "button",
+                "attributes": {
+                    "type": "submit",
+                    "class": ""
+                },
+                "settings": {
+                    "align": "left",
+                    "button_style": "default",
+                    "container_class": "",
+                    "help_message": "",
+                    "background_color": "#1a7efb",
+                    "button_size": "lg",
+                    "color": "#ffffff",
+                    "button_ui": {
+                        "type": "default",
+                        "text": "Enviar mensaje",
+                        "img_url": ""
+                    },
+                    "normal_styles": {
+                        "backgroundColor": "#1a7efb",
+                        "borderColor": "#1a7efb",
+                        "color": "#ffffff",
+                        "borderRadius": "",
+                        "minWidth": ""
+                    },
+                    "hover_styles": {
+                        "backgroundColor": "#ffffff",
+                        "borderColor": "#1a7efb",
+                        "color": "#1a7efb",
+                        "borderRadius": "",
+                        "minWidth": ""
+                    },
+                    "current_state": "normal_styles"
+                },
+                "editor_options": {
+                    "title": "Submit Button"
+                }
+            }
+        },
+        "has_payment": "0",
+        "type": "form",
+        "conditions": null,
+        "metas": [
+            {
+                "meta_key": "template_name",
+                "value": "basic_contact_form"
+            },
+            {
+                "meta_key": "formSettings",
+                "value": "{\"confirmation\":{\"redirectTo\":\"samePage\",\"messageToShow\":\"<p>\\u00a1Gracias por escribirnos! Hemos recibido tu mensaje y te responderemos lo antes posible.<\\/p>\",\"customPage\":null,\"samePageFormBehavior\":\"hide_form\",\"customUrl\":null},\"restrictions\":{\"limitNumberOfEntries\":{\"enabled\":false,\"numberOfEntries\":null,\"period\":\"total\",\"limitReachedMsg\":\"Maximum number of entries exceeded.\"},\"scheduleForm\":{\"enabled\":false,\"start\":null,\"end\":null,\"selectedDays\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\",\"Sunday\"],\"pendingMsg\":\"Form submission is not started yet.\",\"expiredMsg\":\"Form submission is now closed.\"},\"requireLogin\":{\"enabled\":false,\"requireLoginMsg\":\"You must be logged in to submit the form.\"},\"denyEmptySubmission\":{\"enabled\":false,\"message\":\"Sorry, you cannot submit an empty form. Let's hear what you wanna say.\"},\"restrictForm\":{\"enabled\":false,\"fields\":{\"ip\":{\"status\":false,\"values\":\"\",\"message\":\"\\u00a1Lo siento! No puedes enviar un formulario desde tu direcci\\u00f3n IP.\",\"validation_type\":\"fail_on_condition_met\"},\"country\":{\"status\":false,\"values\":[],\"message\":\"\\u00a1Lo siento! No puedes enviar un formulario en el pa\\u00eds en el que resides.\",\"validation_type\":\"fail_on_condition_met\"},\"keywords\":{\"status\":false,\"values\":\"\",\"message\":\"\\u00a1Lo siento! Tu env\\u00edo contiene algunas palabras clave restringidas.\"}}}},\"layout\":{\"labelPlacement\":\"top\",\"helpMessagePlacement\":\"with_label\",\"errorMessagePlacement\":\"inline\",\"cssClassName\":\"\",\"asteriskPlacement\":\"asterisk-right\"},\"delete_entry_on_submission\":\"no\",\"conv_form_per_step_save\":false,\"conv_form_resume_from_last_step\":false,\"appendSurveyResult\":{\"enabled\":false,\"showLabel\":false,\"showCount\":false},\"webmcp\":{\"status\":false,\"tool_name\":\"\",\"tool_description\":\"\"}}"
+            },
+            {
+                "meta_key": "advancedValidationSettings",
+                "value": "{\"status\":false,\"type\":\"all\",\"conditions\":[{\"field\":\"\",\"operator\":\"=\",\"value\":\"\"}],\"error_message\":\"\",\"validation_type\":\"fail_on_condition_met\"}"
+            },
+            {
+                "meta_key": "double_optin_settings",
+                "value": "{\"status\":\"no\",\"confirmation_message\":\"Please check your email inbox to confirm this submission\",\"email_body_type\":\"global\",\"email_subject\":\"Please confirm your form submission\",\"email_body\":\"<h2>Please Confirm Your Submission</h2><p>&nbsp;</p><p style=\"text-align: center;\"><a style=\"color: #ffffff; background-color: #454545; font-size: 16px; border-radius: 5px; text-decoration: none; font-weight: normal; font-style: normal; padding: 0.8rem 1rem; border-color: #0072ff;\" href=\"#confirmation_url#\">Confirm Submission</a></p><p>&nbsp;</p><p>If you received this email by mistake, simply delete it. Your form submission won't proceed if you don't click the confirmation link above.</p>\",\"email_field\":\"\",\"skip_if_logged_in\":\"yes\",\"skip_if_fc_subscribed\":\"no\"}"
+            },
+            {
+                "meta_key": "_primary_email_field",
+                "value": "email"
+            }
+        ]
+    }
+]
