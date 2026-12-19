@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/img/escudo-fondo-oscuro.png">
-    <img src="docs/img/escudo.png" width="110" alt="Escudo del Club Balonmano Pozuelo de Calatrava">
-  </picture>
+  <img src="docs/img/escudo.png" width="130" alt="Escudo del Club Balonmano Pozuelo de Calatrava">
 </p>
 
 <h1 align="center">Soliss BM Pozuelo, en un solo archivo</h1>
